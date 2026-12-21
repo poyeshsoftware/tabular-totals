@@ -1,6 +1,6 @@
 {
     "name": "poyeshsoftware/tabular-totals",
-    "description": "Compute exact grouped integer totals, minima, maxima and record counts from iterable rows",
+    "description": "Group PHP iterables by one or more fields. Compute sums, counts, ranges, subtotals and grand totals for several integer measures in one pass.",
     "type": "library",
     "license": "MIT",
     "require": {"php": ">=8.1"},
